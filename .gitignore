@@ -1,0 +1,32 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+*.dbmdl
+*.jfm
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Local video & temp files (upload demo_billiards_club.mp4 to Google Drive / YouTube and paste link in README.md)
+*.mp4
+*.csv
+Thumbs.db
+.DS_Store
