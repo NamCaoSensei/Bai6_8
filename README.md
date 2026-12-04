@@ -49,4 +49,4 @@ D19CNPM3_24810310617_NguyenHaiNam/
 ---
 
 ## 4. VIDEO CHẠY DEMO
-> **Link video demo:** `[https://drive.google.com/file/d/1aEz3cHIwA7ETONatKiGpxM45GGizd_0f/view?usp=sharing]`
+> **Link video demo:** https://drive.google.com/file/d/1aEz3cHIwA7ETONatKiGpxM45GGizd_0f/view?usp=sharing
